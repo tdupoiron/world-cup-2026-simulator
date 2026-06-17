@@ -1,0 +1,61 @@
+[
+  { "id": "can", "name": "Canada", "code": "CAN", "flag": "🇨🇦", "confederation": "CONCACAF", "group": "A", "rating": 75, "host": true },
+  { "id": "mex", "name": "Mexico", "code": "MEX", "flag": "🇲🇽", "confederation": "CONCACAF", "group": "A", "rating": 79, "host": true },
+  { "id": "ecu", "name": "Ecuador", "code": "ECU", "flag": "🇪🇨", "confederation": "CONMEBOL", "group": "A", "rating": 80, "host": false },
+  { "id": "qat", "name": "Qatar", "code": "QAT", "flag": "🇶🇦", "confederation": "AFC", "group": "A", "rating": 70, "host": false },
+
+  { "id": "usa", "name": "United States", "code": "USA", "flag": "🇺🇸", "confederation": "CONCACAF", "group": "B", "rating": 78, "host": true },
+  { "id": "wal", "name": "Wales", "code": "WAL", "flag": "🏴", "confederation": "UEFA", "group": "B", "rating": 76, "host": false },
+  { "id": "kor", "name": "South Korea", "code": "KOR", "flag": "🇰🇷", "confederation": "AFC", "group": "B", "rating": 79, "host": false },
+  { "id": "nga", "name": "Nigeria", "code": "NGA", "flag": "🇳🇬", "confederation": "CAF", "group": "B", "rating": 77, "host": false },
+
+  { "id": "arg", "name": "Argentina", "code": "ARG", "flag": "🇦🇷", "confederation": "CONMEBOL", "group": "C", "rating": 92, "host": false },
+  { "id": "pol", "name": "Poland", "code": "POL", "flag": "🇵🇱", "confederation": "UEFA", "group": "C", "rating": 78, "host": false },
+  { "id": "jpn", "name": "Japan", "code": "JPN", "flag": "🇯🇵", "confederation": "AFC", "group": "C", "rating": 81, "host": false },
+  { "id": "rsa", "name": "South Africa", "code": "RSA", "flag": "🇿🇦", "confederation": "CAF", "group": "C", "rating": 72, "host": false },
+
+  { "id": "fra", "name": "France", "code": "FRA", "flag": "🇫🇷", "confederation": "UEFA", "group": "D", "rating": 91, "host": false },
+  { "id": "den", "name": "Denmark", "code": "DEN", "flag": "🇩🇰", "confederation": "UEFA", "group": "D", "rating": 82, "host": false },
+  { "id": "tun", "name": "Tunisia", "code": "TUN", "flag": "🇹🇳", "confederation": "CAF", "group": "D", "rating": 73, "host": false },
+  { "id": "aus", "name": "Australia", "code": "AUS", "flag": "🇦🇺", "confederation": "AFC", "group": "D", "rating": 75, "host": false },
+
+  { "id": "esp", "name": "Spain", "code": "ESP", "flag": "🇪🇸", "confederation": "UEFA", "group": "E", "rating": 90, "host": false },
+  { "id": "cri", "name": "Costa Rica", "code": "CRI", "flag": "🇨🇷", "confederation": "CONCACAF", "group": "E", "rating": 71, "host": false },
+  { "id": "ger", "name": "Germany", "code": "GER", "flag": "🇩🇪", "confederation": "UEFA", "group": "E", "rating": 86, "host": false },
+  { "id": "mar", "name": "Morocco", "code": "MAR", "flag": "🇲🇦", "confederation": "CAF", "group": "E", "rating": 83, "host": false },
+
+  { "id": "bra", "name": "Brazil", "code": "BRA", "flag": "🇧🇷", "confederation": "CONMEBOL", "group": "F", "rating": 90, "host": false },
+  { "id": "sui", "name": "Switzerland", "code": "SUI", "flag": "🇨🇭", "confederation": "UEFA", "group": "F", "rating": 80, "host": false },
+  { "id": "cmr", "name": "Cameroon", "code": "CMR", "flag": "🇨🇲", "confederation": "CAF", "group": "F", "rating": 74, "host": false },
+  { "id": "ksa", "name": "Saudi Arabia", "code": "KSA", "flag": "🇸🇦", "confederation": "AFC", "group": "F", "rating": 70, "host": false },
+
+  { "id": "bel", "name": "Belgium", "code": "BEL", "flag": "🇧🇪", "confederation": "UEFA", "group": "G", "rating": 85, "host": false },
+  { "id": "uru", "name": "Uruguay", "code": "URU", "flag": "🇺🇾", "confederation": "CONMEBOL", "group": "G", "rating": 84, "host": false },
+  { "id": "irn", "name": "Iran", "code": "IRN", "flag": "🇮🇷", "confederation": "AFC", "group": "G", "rating": 73, "host": false },
+  { "id": "gha", "name": "Ghana", "code": "GHA", "flag": "🇬🇭", "confederation": "CAF", "group": "G", "rating": 74, "host": false },
+
+  { "id": "por", "name": "Portugal", "code": "POR", "flag": "🇵🇹", "confederation": "UEFA", "group": "H", "rating": 88, "host": false },
+  { "id": "sen", "name": "Senegal", "code": "SEN", "flag": "🇸🇳", "confederation": "CAF", "group": "H", "rating": 80, "host": false },
+  { "id": "col", "name": "Colombia", "code": "COL", "flag": "🇨🇴", "confederation": "CONMEBOL", "group": "H", "rating": 84, "host": false },
+  { "id": "pan", "name": "Panama", "code": "PAN", "flag": "🇵🇦", "confederation": "CONCACAF", "group": "H", "rating": 70, "host": false },
+
+  { "id": "eng", "name": "England", "code": "ENG", "flag": "🏴", "confederation": "UEFA", "group": "I", "rating": 89, "host": false },
+  { "id": "ned", "name": "Netherlands", "code": "NED", "flag": "🇳🇱", "confederation": "UEFA", "group": "I", "rating": 87, "host": false },
+  { "id": "civ", "name": "Ivory Coast", "code": "CIV", "flag": "🇨🇮", "confederation": "CAF", "group": "I", "rating": 75, "host": false },
+  { "id": "nzl", "name": "New Zealand", "code": "NZL", "flag": "🇳🇿", "confederation": "OFC", "group": "I", "rating": 68, "host": false },
+
+  { "id": "ita", "name": "Italy", "code": "ITA", "flag": "🇮🇹", "confederation": "UEFA", "group": "J", "rating": 86, "host": false },
+  { "id": "cro", "name": "Croatia", "code": "CRO", "flag": "🇭🇷", "confederation": "UEFA", "group": "J", "rating": 83, "host": false },
+  { "id": "per", "name": "Peru", "code": "PER", "flag": "🇵🇪", "confederation": "CONMEBOL", "group": "J", "rating": 76, "host": false },
+  { "id": "egy", "name": "Egypt", "code": "EGY", "flag": "🇪🇬", "confederation": "CAF", "group": "J", "rating": 77, "host": false },
+
+  { "id": "ned2", "name": "Serbia", "code": "SRB", "flag": "🇷🇸", "confederation": "UEFA", "group": "K", "rating": 80, "host": false },
+  { "id": "mli", "name": "Mali", "code": "MLI", "flag": "🇲🇱", "confederation": "CAF", "group": "K", "rating": 73, "host": false },
+  { "id": "chl", "name": "Chile", "code": "CHL", "flag": "🇨🇱", "confederation": "CONMEBOL", "group": "K", "rating": 78, "host": false },
+  { "id": "jam", "name": "Jamaica", "code": "JAM", "flag": "🇯🇲", "confederation": "CONCACAF", "group": "K", "rating": 71, "host": false },
+
+  { "id": "sco", "name": "Scotland", "code": "SCO", "flag": "🏴", "confederation": "UEFA", "group": "L", "rating": 77, "host": false },
+  { "id": "tur", "name": "Turkey", "code": "TUR", "flag": "🇹🇷", "confederation": "UEFA", "group": "L", "rating": 81, "host": false },
+  { "id": "par", "name": "Paraguay", "code": "PAR", "flag": "🇵🇾", "confederation": "CONMEBOL", "group": "L", "rating": 74, "host": false },
+  { "id": "uzb", "name": "Uzbekistan", "code": "UZB", "flag": "🇺🇿", "confederation": "AFC", "group": "L", "rating": 72, "host": false }
+]

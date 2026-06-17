@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0f2c4a 0%, #07111f 60%, #050a12 100%);
+  color: #f1f5f9;
+  min-height: 100vh;
+}
+
+.pitch-pattern {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
